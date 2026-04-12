@@ -2,7 +2,7 @@
 
 /*
  * ==================
- *   START OF HW-13
+ *   START OF HW-14
  * ==================
  *
  * HERE IS NO MARKUP.
@@ -98,10 +98,10 @@ const users = [
   },
 ];
 
-// TASKS 1-5: NOT READY
+// TASKS 1-5: READY
 // TASK 1
 const getUserNames = (users) => {
-  // You code here...
+  return users.map((u) => u.name);
 };
 
 console.log(getUserNames(users));
@@ -109,32 +109,32 @@ console.log(getUserNames(users));
 
 // TASK 2
 const getUsersWithEyeColor = (users, color) => {
-  // Your code here...
+  return users.filter((u) => u.eyeColor === color);
 };
 
 console.log(getUsersWithEyeColor(users, "blue")); // [object Moore Hensley, object Sharlene Bush, object Carey Barr]
 
 // TASK 3
 const getUsersWithGender = (users, gender) => {
-  // Your code here...
+  return users.filter((u) => u.gender === gender).map((u) => u.name);
 };
 
 console.log(getUsersWithGender(users, "male")); // [ 'Moore Hensley', 'Ross Vazquez', 'Carey Barr', 'Blackburn Dotson' ]
 
 // TASK 4
 const getInactiveUsers = (users) => {
-  // Your code here...
+  return users.filter((u) => !u.isActive);
 };
 
 console.log(getInactiveUsers(users)); // [object Moore Hensley, object Ross Vazquez, object Blackburn Dotson]
 
 // TASK 5
 const getUserWithEmail = (users, email) => {
-  // Your code here...
+  return users.find((u) => u.email === email);
 };
 
-console.log(getUserWithEmail(users, "shereeanthony@kog.com")); // {object користувача Sheree Anthony}
-console.log(getUserWithEmail(users, "elmahead@omatom.com")); // {object користувача Elma Head}
+console.log(getUserWithEmail(users, "shereeanthony@kog.com")); // {object Sheree Anthony}
+console.log(getUserWithEmail(users, "elmahead@omatom.com")); // {object Elma Head}
 
 /*
  * ================
